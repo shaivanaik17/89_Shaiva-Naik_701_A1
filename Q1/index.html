@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GetHello Demo</title>
+</head>
+<body>
+  <h1>Welcome to NodeJS Serever</h1>
+  <button onclick="callHello()">Click Me</button>
+  <p id="output"></p>
+
+  <script>
+    function callHello() {
+      fetch('/gethello')   // AJAX call using fetch()
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById('output').innerText = data;
+        })
+        .catch(err => {
+          document.getElementById('output').innerText = 'Error: ' + err;
+        });
+    }
+  </script>
+</body>
+</html>

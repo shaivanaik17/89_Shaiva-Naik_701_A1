@@ -1,0 +1,12 @@
+{
+  "name": "myapp",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",        
+    "test": "node test.js",          
+    "app": "node app.js",    
+    "main": "node main.js",     
+    "end": "node end.js"      
+}
+}
